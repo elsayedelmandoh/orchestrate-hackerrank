@@ -25,6 +25,9 @@ the numbers from the dataset and gives one verdict per scored case.
 The deliverables are in [`docs/deliverables/`](./docs/deliverables/): `code.zip`, `output.csv`,
 `chat_transcript.zip`, and `interview-brief.md`.
 
+A 25-second silent recording of one full run is in
+[`docs/assets/agent-run.mp4`](./docs/assets/agent-run.mp4).
+
 | Measure | Result |
 | --- | --- |
 | `output.csv` | 500 rows, one per scored request, header exactly as the contract asks |
