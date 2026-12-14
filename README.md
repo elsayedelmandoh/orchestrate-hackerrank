@@ -34,6 +34,7 @@ A 25-second silent recording of one full run is in
 
 | Measure | Result |
 | --- | --- |
+| Status | submitted, and the AI interview is completed; HackerRank announces the results on 15 December 2026 |
 | `output.csv` | 500 rows, one per scored request, header exactly as the contract asks |
 | Validator | all checks passed: 500 cases, 2,500 JSON cells, no failures |
 | Evaluator | 496 pass, 2 warn, 2 fail out of 500 |
