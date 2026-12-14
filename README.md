@@ -3,6 +3,10 @@
 The December edition of Orchestrate is finished. This repository holds the working solution, the
 evaluator, the reports, and the three files that go to HackerRank.
 
+## Demo
+
+Also on YouTube: [orchestrate-hackerrank - a real run of the campaign budget agent](https://youtu.be/pM-VxyNR570).
+
 ## Table of Contents
 
 - [Overview](#overview)
